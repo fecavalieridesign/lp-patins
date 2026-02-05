@@ -1,9 +1,0 @@
-{
-    "version": "0.2",
-    "ignorePaths": [],
-    "dictionaryDefinitions": [],
-    "dictionaries": [],
-    "words": ["usesnitap", "snitap", "laviniapereira"],
-    "ignoreWords": [],
-    "import": ["@cspell/dict-pt-br/cspell-ext.json"]
-}
